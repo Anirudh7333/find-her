@@ -19,6 +19,32 @@ The city breathes around you: crowds shift, rain falls, neon bleeds across wet c
 
 ## Screenshots
 
+<table>
+  <tr>
+    <td align="center"><b>The City</b></td>
+    <td align="center"><b>Neo-Noir Atmosphere</b></td>
+  </tr>
+  <tr>
+    <td><img src="References/01_City_Environment/A_01.jpg" width="400" alt="City Environment"/></td>
+    <td><img src="References/04_Concept_Art_NeoNoir/D_03.jpg" width="400" alt="Neo-Noir Atmosphere"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Your Character</b></td>
+    <td align="center"><b>The Real Girl</b></td>
+  </tr>
+  <tr>
+    <td><img src="References/03_Character_Player/B_01.jpg" width="400" alt="Player Character"/></td>
+    <td><img src="References/02_Character_Women/C_01.jpg" width="400" alt="The Real Girl"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Lighting &amp; Mood</b></td>
+    <td align="center"><b>Concept Art</b></td>
+  </tr>
+  <tr>
+    <td><img src="References/05_Lighting_Mood/E_01.jpg" width="400" alt="Lighting Mood"/></td>
+    <td><img src="References/04_Concept_Art_NeoNoir/D_07.jpg" width="400" alt="Concept Art"/></td>
+  </tr>
+</table>
 
 ---
 
