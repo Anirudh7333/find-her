@@ -2,9 +2,6 @@
 
 > *A young man wanders a photorealistic city in search of a real girl — but he is hunted by beautiful women who are not what they seem.*
 
-<p align="center">
-  <img src="References/04_Concept_Art_NeoNoir/D_01.jpg" width="100%" alt="Find Her — Concept Art"/>
-</p>
 
 ---
 
@@ -194,20 +191,7 @@ FindHer/
 
 ---
 
-## Art Direction
 
-<p align="center">
-  <img src="References/04_Concept_Art_NeoNoir/D_05.jpg" width="49%" alt="Concept Art"/>
-  <img src="References/04_Concept_Art_NeoNoir/D_09.jpg" width="49%" alt="Concept Art"/>
-</p>
-<p align="center">
-  <img src="References/01_City_Environment/A_05.jpg" width="49%" alt="City"/>
-  <img src="References/05_Lighting_Mood/E_03.jpg" width="49%" alt="Lighting"/>
-</p>
-
-The visual language draws from **neo-noir cinema**: wet streets reflecting neon, deep shadows with hard rim lighting, colour palettes built around amber, cyan, and near-black. The city feels alive and hostile at the same time.
-
----
 
 ## License
 
