@@ -1,0 +1,30 @@
+# Unreal Engine generated
+Binaries/
+Build/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+DerivedDataCache/
+
+# Compiled C++
+*.pdb
+*.exp
+*.lib
+*.dll
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# References are large — track with Git LFS or exclude
+# References/**/*.jpg
+# References/**/*.png
+# References/**/*.jpeg
+# Uncomment above if you want to exclude reference images from git
